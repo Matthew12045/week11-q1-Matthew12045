@@ -1,0 +1,9 @@
+**/.vscode
+**/.DS_Store
+*.out
+**/Tester
+**/eval_quiz.exe
+**/eval_quiz
+**/eval_quiz.app
+quiz_pool/Yuth3/test.py
+quiz_pool/Yuth3/PrepSevenSegmentDisplay/test.py
